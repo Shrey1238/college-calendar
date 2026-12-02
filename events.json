@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:09:47.940826+00:00",
+  "generated_at": "2026-12-02T02:36:34.420706+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -639,6 +639,16 @@
       "location": null
     },
     {
+      "title": "Project 4: Submit Peer-Review Materials",
+      "start": "2026-12-04",
+      "end": null,
+      "course": "engl1102",
+      "type": "assignment",
+      "source": "canvas",
+      "url": "https://gatech.instructure.com/calendar?include_contexts=course_545460&month=12&year=2026#assignment_2692360",
+      "location": null
+    },
+    {
       "title": "Spring Fundamentals & MVC (202608/CS/1331/FAB/94712)",
       "start": "2026-12-04T16:00:00+00:00",
       "end": "2026-12-04T16:00:00+00:00",
@@ -749,6 +759,16 @@
       "url": null,
       "location": null,
       "notes": "In-class, 11:20 AM - 2:10 PM. Check which section you're in \u2014 A/GR's final is Dec 16."
+    },
+    {
+      "title": "Final Portfolio",
+      "start": "2026-12-13",
+      "end": null,
+      "course": "engl1102",
+      "type": "final",
+      "source": "canvas",
+      "url": "https://gatech.instructure.com/calendar?include_contexts=course_545460&month=12&year=2026#assignment_2692356",
+      "location": null
     },
     {
       "title": "CS 1331 Final Exam (Section A/GR)",
