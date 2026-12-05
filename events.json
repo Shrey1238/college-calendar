@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:52:55.980519+00:00",
+  "generated_at": "2026-12-05T07:49:51.996731+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -115,16 +115,6 @@
       "url": null,
       "location": null,
       "notes": "Last day to withdraw from a course with a W."
-    },
-    {
-      "title": "Homework 05",
-      "start": "2026-11-05T01:00:00+00:00",
-      "end": "2026-11-05T01:00:00+00:00",
-      "course": "cs1331",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=11&year=2026#assignment_2544272",
-      "location": null
     },
     {
       "title": "GPS W11",
