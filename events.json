@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:33:38.280319+00:00",
+  "generated_at": "2026-12-07T08:17:39.277404+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -115,36 +115,6 @@
       "url": null,
       "location": null,
       "notes": "Last day to withdraw from a course with a W."
-    },
-    {
-      "title": "GPS W11",
-      "start": "2026-11-06",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583432",
-      "location": null
-    },
-    {
-      "title": "Lab 4 - Submission & Peer Evals",
-      "start": "2026-11-06",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583494",
-      "location": null
-    },
-    {
-      "title": "Week 12 Preview",
-      "start": "2026-11-06",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583528",
-      "location": null
     },
     {
       "title": "Project 3: Self-Evaluation",
