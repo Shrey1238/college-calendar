@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:31:07.625682+00:00",
+  "generated_at": "2026-12-09T11:27:11.576715+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -115,16 +115,6 @@
       "url": null,
       "location": null,
       "notes": "Last day to withdraw from a course with a W."
-    },
-    {
-      "title": "Project 3: Self-Evaluation",
-      "start": "2026-11-08",
-      "end": null,
-      "course": "engl1102",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_545460&month=11&year=2026#assignment_2668056",
-      "location": null
     },
     {
       "title": "14) Exceptions, File I/O, Sorting (202608/CS/1331/FAB/94712)",
@@ -589,29 +579,19 @@
       "location": null
     },
     {
-      "title": "Test 3 Wrapper",
-      "start": "2026-12-08",
-      "end": null,
-      "course": "phys2211",
-      "type": "exam",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583380",
-      "location": null
-    },
-    {
-      "title": "Wiki Resource Submission",
-      "start": "2026-12-08",
-      "end": null,
-      "course": "phys2211",
+      "title": "Homework 09",
+      "start": "2026-12-09T01:00:00+00:00",
+      "end": "2026-12-09T01:00:00+00:00",
+      "course": "cs1331",
       "type": "assignment",
       "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583550",
+      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=12&year=2026#assignment_2544280",
       "location": null
     },
     {
       "title": "Physics 1 Post-Test",
-      "start": "2026-12-08",
-      "end": null,
+      "start": "2026-12-09T16:59:00+00:00",
+      "end": "2026-12-09T16:59:00+00:00",
       "course": "phys2211",
       "type": "exam",
       "source": "canvas",
@@ -620,8 +600,8 @@
     },
     {
       "title": "Review for Final Exam",
-      "start": "2026-12-08",
-      "end": null,
+      "start": "2026-12-09T16:59:00+00:00",
+      "end": "2026-12-09T16:59:00+00:00",
       "course": "phys2211",
       "type": "final",
       "source": "canvas",
@@ -629,13 +609,23 @@
       "location": null
     },
     {
-      "title": "Homework 09",
-      "start": "2026-12-09T01:00:00+00:00",
-      "end": "2026-12-09T01:00:00+00:00",
-      "course": "cs1331",
+      "title": "Test 3 Wrapper",
+      "start": "2026-12-09T16:59:00+00:00",
+      "end": "2026-12-09T16:59:00+00:00",
+      "course": "phys2211",
+      "type": "exam",
+      "source": "canvas",
+      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583380",
+      "location": null
+    },
+    {
+      "title": "Wiki Resource Submission",
+      "start": "2026-12-09T16:59:00+00:00",
+      "end": "2026-12-09T16:59:00+00:00",
+      "course": "phys2211",
       "type": "assignment",
       "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=12&year=2026#assignment_2544280",
+      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583550",
       "location": null
     },
     {
