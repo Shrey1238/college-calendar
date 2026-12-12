@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:10:24.431575+00:00",
+  "generated_at": "2026-12-12T09:37:31.094331+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -115,46 +115,6 @@
       "url": null,
       "location": null,
       "notes": "Last day to withdraw from a course with a W."
-    },
-    {
-      "title": "Career Planning--Resume Final",
-      "start": "2026-11-11",
-      "end": null,
-      "course": "gt1000",
-      "type": "final",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_548090&month=11&year=2026#assignment_2541326",
-      "location": null
-    },
-    {
-      "title": "15) Generics (202608/CS/1331/FAB/94712)",
-      "start": "2026-11-11T16:00:00+00:00",
-      "end": "2026-11-11T16:00:00+00:00",
-      "course": "cs1331",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=11&year=2026#assignment_2544224",
-      "location": null
-    },
-    {
-      "title": "PHYS 2211 section C lecture",
-      "start": "2026-11-11T17:30:00+00:00",
-      "end": "2026-11-11T19:00:00+00:00",
-      "course": "phys2211",
-      "type": "class",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#calendar_event_5216217",
-      "location": null
-    },
-    {
-      "title": "Homework 06",
-      "start": "2026-11-12T01:00:00+00:00",
-      "end": "2026-11-12T01:00:00+00:00",
-      "course": "cs1331",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=11&year=2026#assignment_2544274",
-      "location": null
     },
     {
       "title": "GPS W12",
