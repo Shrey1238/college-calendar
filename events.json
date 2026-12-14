@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:41:25.418663+00:00",
+  "generated_at": "2026-12-14T14:10:55.299654+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -115,56 +115,6 @@
       "url": null,
       "location": null,
       "notes": "Last day to withdraw from a course with a W."
-    },
-    {
-      "title": "GPS W12",
-      "start": "2026-11-13",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583428",
-      "location": null
-    },
-    {
-      "title": "HW W11",
-      "start": "2026-11-13",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583454",
-      "location": null
-    },
-    {
-      "title": "HW W12",
-      "start": "2026-11-13",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583456",
-      "location": null
-    },
-    {
-      "title": "Lab 4 - Peer Points",
-      "start": "2026-11-13",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583492",
-      "location": null
-    },
-    {
-      "title": "Week 13 Preview",
-      "start": "2026-11-13",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583530",
-      "location": null
     },
     {
       "title": "CS 1331 Exam 3",
