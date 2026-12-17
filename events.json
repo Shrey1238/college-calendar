@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:09:23.081629+00:00",
+  "generated_at": "2026-12-17T22:07:18.672100+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -589,6 +589,16 @@
       "type": "final",
       "source": "canvas",
       "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583418",
+      "location": null
+    },
+    {
+      "title": "Peer-Review and Forum Posts",
+      "start": "2026-12-19",
+      "end": null,
+      "course": "engl1102",
+      "type": "assignment",
+      "source": "canvas",
+      "url": "https://gatech.instructure.com/calendar?include_contexts=course_545460&month=12&year=2026#assignment_2708686",
       "location": null
     },
     {
