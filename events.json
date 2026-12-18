@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:49:47.907903+00:00",
+  "generated_at": "2026-12-18T22:00:23.192787+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -137,36 +137,6 @@
       "url": null,
       "location": null,
       "notes": "In-class quiz."
-    },
-    {
-      "title": "Career Planning--Career Reflection",
-      "start": "2026-11-18T14:30:00+00:00",
-      "end": "2026-11-18T14:30:00+00:00",
-      "course": "gt1000",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_548090&month=11&year=2026#assignment_2541322",
-      "location": null
-    },
-    {
-      "title": "LinkedIn Profile",
-      "start": "2026-11-18T14:30:00+00:00",
-      "end": "2026-11-18T14:30:00+00:00",
-      "course": "gt1000",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_548090&month=11&year=2026#assignment_2541332",
-      "location": null
-    },
-    {
-      "title": "PHYS 2211 section C lecture",
-      "start": "2026-11-18T17:30:00+00:00",
-      "end": "2026-11-18T19:00:00+00:00",
-      "course": "phys2211",
-      "type": "class",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#calendar_event_5216219",
-      "location": null
     },
     {
       "title": "Homework 07",
