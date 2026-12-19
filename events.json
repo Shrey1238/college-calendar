@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:00:23.192787+00:00",
+  "generated_at": "2026-12-19T05:15:39.268804+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -137,26 +137,6 @@
       "url": null,
       "location": null,
       "notes": "In-class quiz."
-    },
-    {
-      "title": "Homework 07",
-      "start": "2026-11-19T01:00:00+00:00",
-      "end": "2026-11-19T01:00:00+00:00",
-      "course": "cs1331",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=11&year=2026#assignment_2544276",
-      "location": null
-    },
-    {
-      "title": "Programming Exercise 05",
-      "start": "2026-11-19T01:00:00+00:00",
-      "end": "2026-11-19T01:00:00+00:00",
-      "course": "cs1331",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=11&year=2026#assignment_2544292",
-      "location": null
     },
     {
       "title": "GPS W13",
