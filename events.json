@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:21:31.694006+00:00",
+  "generated_at": "2026-12-20T21:38:24.890864+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -186,16 +186,6 @@
       "type": "exam",
       "source": "canvas",
       "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583374",
-      "location": null
-    },
-    {
-      "title": "16) ADTs, LinkedLists, Collections (202608/CS/1331/FAB/94712)",
-      "start": "2026-11-20T16:00:00+00:00",
-      "end": "2026-11-20T16:00:00+00:00",
-      "course": "cs1331",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=11&year=2026#assignment_2544222",
       "location": null
     },
     {
