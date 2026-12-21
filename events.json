@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:38:24.890864+00:00",
+  "generated_at": "2026-12-21T05:43:28.147095+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -137,56 +137,6 @@
       "url": null,
       "location": null,
       "notes": "In-class quiz."
-    },
-    {
-      "title": "GPS W13",
-      "start": "2026-11-20",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583430",
-      "location": null
-    },
-    {
-      "title": "HW W13",
-      "start": "2026-11-20",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583458",
-      "location": null
-    },
-    {
-      "title": "Lab 5 - Submission & Peer Evals",
-      "start": "2026-11-20",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583498",
-      "location": null
-    },
-    {
-      "title": "Public Lecture Review",
-      "start": "2026-11-20",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583502",
-      "location": null
-    },
-    {
-      "title": "Test 2 Wrapper",
-      "start": "2026-11-20",
-      "end": null,
-      "course": "phys2211",
-      "type": "exam",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583374",
-      "location": null
     },
     {
       "title": "Review for Test 3",
