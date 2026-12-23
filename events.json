@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:09:50.115287+00:00",
+  "generated_at": "2026-12-23T06:03:11.727890+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -139,46 +139,6 @@
       "notes": "In-class quiz."
     },
     {
-      "title": "Review for Test 3",
-      "start": "2026-11-23",
-      "end": null,
-      "course": "phys2211",
-      "type": "exam",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583510",
-      "location": null
-    },
-    {
-      "title": "Test 3",
-      "start": "2026-11-23",
-      "end": null,
-      "course": "phys2211",
-      "type": "exam",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583520",
-      "location": null
-    },
-    {
-      "title": "PHYS 2211 section C lecture",
-      "start": "2026-11-23T17:30:00+00:00",
-      "end": "2026-11-23T19:00:00+00:00",
-      "course": "phys2211",
-      "type": "class",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#calendar_event_5216223",
-      "location": null
-    },
-    {
-      "title": "PHYS 2211 section C lecture",
-      "start": "2026-11-25T17:30:00+00:00",
-      "end": "2026-11-25T19:00:00+00:00",
-      "course": "phys2211",
-      "type": "class",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#calendar_event_5216225",
-      "location": null
-    },
-    {
       "title": "Academic Success Assignment",
       "start": "2026-11-27",
       "end": null,
@@ -186,46 +146,6 @@
       "type": "assignment",
       "source": "canvas",
       "url": "https://gatech.instructure.com/calendar?include_contexts=course_548090&month=11&year=2026#assignment_2541318",
-      "location": null
-    },
-    {
-      "title": "HW W14",
-      "start": "2026-11-30",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583460",
-      "location": null
-    },
-    {
-      "title": "Lab 5 - Peer Points",
-      "start": "2026-11-30",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583496",
-      "location": null
-    },
-    {
-      "title": "Week 14+15 Preview",
-      "start": "2026-11-30",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#assignment_2583532",
-      "location": null
-    },
-    {
-      "title": "PHYS 2211 section C lecture",
-      "start": "2026-11-30T17:30:00+00:00",
-      "end": "2026-11-30T19:00:00+00:00",
-      "course": "phys2211",
-      "type": "class",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=11&year=2026#calendar_event_5216227",
       "location": null
     },
     {
@@ -249,16 +169,6 @@
       "location": null
     },
     {
-      "title": "PHYS 2211 section C lecture",
-      "start": "2026-12-02T17:30:00+00:00",
-      "end": "2026-12-02T19:00:00+00:00",
-      "course": "phys2211",
-      "type": "class",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#calendar_event_5216229",
-      "location": null
-    },
-    {
       "title": "Homework 08",
       "start": "2026-12-03T01:00:00+00:00",
       "end": "2026-12-03T01:00:00+00:00",
@@ -276,16 +186,6 @@
       "type": "assignment",
       "source": "canvas",
       "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=12&year=2026#assignment_2544294",
-      "location": null
-    },
-    {
-      "title": "GPS W15",
-      "start": "2026-12-04",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583434",
       "location": null
     },
     {
@@ -339,16 +239,6 @@
       "location": null
     },
     {
-      "title": "PHYS 2211 section C lecture",
-      "start": "2026-12-07T17:30:00+00:00",
-      "end": "2026-12-07T19:00:00+00:00",
-      "course": "phys2211",
-      "type": "class",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#calendar_event_5216231",
-      "location": null
-    },
-    {
       "title": "Homework 09",
       "start": "2026-12-09T01:00:00+00:00",
       "end": "2026-12-09T01:00:00+00:00",
@@ -356,46 +246,6 @@
       "type": "assignment",
       "source": "canvas",
       "url": "https://gatech.instructure.com/calendar?include_contexts=course_530698&month=12&year=2026#assignment_2544280",
-      "location": null
-    },
-    {
-      "title": "Physics 1 Post-Test",
-      "start": "2026-12-09T16:59:00+00:00",
-      "end": "2026-12-09T16:59:00+00:00",
-      "course": "phys2211",
-      "type": "exam",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2584148",
-      "location": null
-    },
-    {
-      "title": "Review for Final Exam",
-      "start": "2026-12-09T16:59:00+00:00",
-      "end": "2026-12-09T16:59:00+00:00",
-      "course": "phys2211",
-      "type": "final",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583504",
-      "location": null
-    },
-    {
-      "title": "Test 3 Wrapper",
-      "start": "2026-12-09T16:59:00+00:00",
-      "end": "2026-12-09T16:59:00+00:00",
-      "course": "phys2211",
-      "type": "exam",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583380",
-      "location": null
-    },
-    {
-      "title": "Wiki Resource Submission",
-      "start": "2026-12-09T16:59:00+00:00",
-      "end": "2026-12-09T16:59:00+00:00",
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583550",
       "location": null
     },
     {
@@ -418,26 +268,6 @@
       "url": null,
       "location": null,
       "notes": "Final quiz \u2014 syllabus says attendance is mandatory. 6:00 PM."
-    },
-    {
-      "title": "Edstem Participation",
-      "start": "2026-12-11",
-      "end": null,
-      "course": "phys2211",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583420",
-      "location": null
-    },
-    {
-      "title": "Final Exam",
-      "start": "2026-12-11",
-      "end": null,
-      "course": "phys2211",
-      "type": "final",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583422",
-      "location": null
     },
     {
       "title": "CS 1331 Final Exam (Section B)",
@@ -470,16 +300,6 @@
       "url": null,
       "location": null,
       "notes": "In-class, 8:00 AM - 10:50 AM. Check which section you're in \u2014 B's final is Dec 11."
-    },
-    {
-      "title": "Conflict Final",
-      "start": "2026-12-18",
-      "end": null,
-      "course": "phys2211",
-      "type": "final",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_534420&month=12&year=2026#assignment_2583418",
-      "location": null
     },
     {
       "title": "Peer-Review and Forum Posts",
