@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:18:20.097337+00:00",
+  "generated_at": "2026-12-28T06:40:42.825787+00:00",
   "courses": {
     "cs1331": {
       "name": "CS 1331",
@@ -137,16 +137,6 @@
       "url": null,
       "location": null,
       "notes": "In-class quiz."
-    },
-    {
-      "title": "Academic Success Assignment",
-      "start": "2026-11-27",
-      "end": null,
-      "course": "gt1000",
-      "type": "assignment",
-      "source": "canvas",
-      "url": "https://gatech.instructure.com/calendar?include_contexts=course_548090&month=11&year=2026#assignment_2541318",
-      "location": null
     },
     {
       "title": "Constellation of Support",
